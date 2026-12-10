@@ -6,6 +6,8 @@
 
 I'm a software developer and full-time IT student at **Central University of Technology**, focused on building functional, scalable, and user-oriented applications. My experience spans full-stack web development using **HTML, CSS, JavaScript, and C#**, cross-platform mobile development with **Flutter**, and web application development with **ASP.NET**. I approach development with a problem-solving mindset, a willingness to tackle complex challenges, and a drive to continually refine my skills and build meaningful software.
 
+[![Portfolio Website](https://img.shields.io/badge/Visit%20My%20Website-181717?style=for-the-badge&logo=google-chrome&logoColor=white)](https://truce-hash.github.io/Portfolio/)
+
 ## 🛠️ My Tech Stack
 
 ### 💻 Languages
@@ -64,7 +66,7 @@ I'm a software developer and full-time IT student at **Central University of Tec
   <img src="https://skillicons.dev/icons?i=py,ts" alt="Python, TypeScript" />
 </p>
 
-I'm currently learning **Python**, and I'm also interested in learning **TypeScript** and everything **AI** 🤖.
+I'm currently learning **Python** and everything **AI**.
 
 ## 📫 Get In Touch
 
