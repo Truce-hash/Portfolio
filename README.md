@@ -63,7 +63,7 @@ I'm a software developer and full-time IT student at **Central University of Tec
 ## 🌱 Currently Learning
 
 <p>
-  <img src="https://skillicons.dev/icons?i=py,ts" alt="Python, TypeScript" />
+  <img src="https://skillicons.dev/icons?i=py" alt="Python" />
 </p>
 
 I'm currently learning **Python** and everything **AI**.
